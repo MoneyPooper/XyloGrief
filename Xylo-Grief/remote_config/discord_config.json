@@ -1,0 +1,13 @@
+{
+  "token": "FILL:DISCORD_BOT_TOKEN",
+  "guild_id": 0,
+  "cmd_channel_id": 0,
+  "log_channel_id": 0,
+  "allowed_user_ids": [],
+  "prefix": "!",
+  "rate_limit_per_user": 5,
+  "rate_limit_window_s": 60,
+  "confirm_own_required": true,
+  "max_bots_per_attack": 2000,
+  "max_duration_s": 600
+}

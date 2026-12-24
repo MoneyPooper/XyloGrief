@@ -1,0 +1,15 @@
+{
+  "targets": [
+    {"host": "127.0.0.1", "port": 25565, "weight": 1.0},
+    {"host": "127.0.0.1", "port": 25566, "vectors": ["statusslam"], "weight": 0.5}
+  ],
+  "default_vectors": ["botflood", "packetflood"],
+  "default_bots": 100,
+  "parallel": 5,
+  "wave_size": 10,
+  "wave_cooldown_s": 30,
+  "budget": {"bps_mbps": 100, "bots": 2000, "threads": 1000, "pps": 500000},
+  "overrides": {},
+  "stop_on_all_down": true,
+  "continue_on_target_error": true
+}
