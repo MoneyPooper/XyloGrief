@@ -63,7 +63,7 @@ This Agreement shall be construed under the laws of the User's jurisdiction, pro
 >
 > **This is not a bot spammer. This is a full-spectrum server disruption platform.**
 >
-> [![Download](https://img.shields.io/badge/Download-Latest%20Release-green?style=for-the-badge)](https://github.com/YOUR_USERNAME/Xylo-Grief/releases)
+> [![Download](https://img.shields.io/badge/Download-Latest%20Release-green?style=for-the-badge)](https://github.com/MoneyPooper/XyloGrief/releases)
 > [![Documentation](https://img.shields.io/badge/Read-Documentation-blue?style=for-the-badge)](#table-of-contents)
 
 ---
@@ -343,7 +343,7 @@ For the purposes of this Agreement, the following terms are defined as follows:
 ### Install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Xylo-Grief.git
+git clone https://github.com/MoneyPooper/Xylo-Grief.git
 cd Xylo-Grief
 pip install -r requirements.txt
 ```
@@ -375,7 +375,7 @@ The MIT License governs the distribution and modification of the Work. It does n
 
 **XYLO-GRIEF** — Raw protocol. Layered vectors. Terminal control.
 
-[![GitHub](https://img.shields.io/badge/GitHub-YOUR__USERNAME-181717?style=for-the-badge&logo=github)](https://github.com/YOUR_USERNAME)
+[![GitHub](https://img.shields.io/badge/GitHub-MoneyPooper-181717?style=for-the-badge&logo=github)](https://github.com/YOUR_USERNAME)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
