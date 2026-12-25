@@ -363,7 +363,7 @@ python menu.py
 
 ---
 
-## Contact:
+## CONTACT:
 **If you have any questions or anything, contact me with these links**
 Discord support and updates server: https://discord.gg/KsjHKJZp8t
 Email: johndoedev@atomicmail.io
