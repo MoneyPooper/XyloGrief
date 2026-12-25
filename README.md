@@ -342,8 +342,10 @@ For the purposes of this Agreement, the following terms are defined as follows:
 
 ### Install
 
+First, install the latest releases, click the badge below to go to the latest releases page:
+> [![Download](https://img.shields.io/badge/Download-Latest%20Release-green?style=for-the-badge)](https://github.com/MoneyPooper/XyloGrief/releases)
+
 ```bash
-git clone https://github.com/MoneyPooper/XyloGrief.git
 cd XyloGrief
 pip install -r requirements.txt
 ```
