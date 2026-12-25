@@ -363,6 +363,12 @@ python menu.py
 
 ---
 
+## Contact:
+**If you have any questions or anything, contact me with these links**
+Discord support and updates server: https://discord.gg/KsjHKJZp8t
+Email: johndoedev@atomicmail.io
+
+---
 ## LICENSE
 
 MIT License. See the [LICENSE](LICENSE) file for the full text.
@@ -380,7 +386,4 @@ The MIT License governs the distribution and modification of the Work. It does n
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
 </div>
-## Contact:
-**If you have any questions or anything, contact me with these links**
-Discord support and updates server: https://discord.gg/KsjHKJZp8t
-Email: johndoedev@atomicmail.io
+
